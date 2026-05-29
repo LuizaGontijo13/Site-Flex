@@ -1,0 +1,276 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+
+#img{
+border-radius: 100%;
+width: 160px;
+height: 160px;
+background-image: url(author.jpg);
+background-size: cover;
+}
+header{
+    height: 100vh;
+    width: 22%;
+    background-color: rgb(255, 255, 255);
+    position: fixed;
+}
+header h4{
+    letter-spacing: -1px;
+    font-weight: bold;
+    color: black;
+    font-size: 27px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header a{
+    text-decoration: none;
+    color: rgb(102, 99, 99);
+    font-size: 21px;
+}
+.baixo{
+    margin-top: 30vh;
+}
+.baixo p{
+    font-size: 20px;
+    color: black;
+}
+.baixo input{
+    height: 3vh;
+    width: 25vh;
+}
+.div1 a:hover{
+   color: black;
+   text-decoration: underline;
+}
+.home{
+    color: black;
+   text-decoration: underline;
+}
+#centro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.div1 li {
+    margin-bottom: 20%;
+    list-style: none;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+section{
+    display: flex;
+    margin-left: 22%;
+    width: 78%;
+    background-color: rgb(235, 235, 235);
+}
+#img2 img{
+    width: 742px;
+    height: 963px;
+    object-fit: cover;
+}
+body{
+    display: flex;
+}
+section h1{
+    color: rgb(170, 170, 170);
+}
+section h1{
+    color: #636363;
+}
+section h4{
+    font-size: 50px;
+}
+section h1{
+    margin-top: -15%;
+    font-size: 70px;
+    color: rgb(156, 156, 156);
+    z-index: -90;
+    position: absolute;
+}
+section{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    z-index: -100;
+}
+
+#sec01 p{
+    z-index: 1;
+    font-size: 18px;
+    font-weight: 400;}
+#sec01{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 80vh;
+    margin-top: -5% ;
+    line-height: 1.5;
+}
+#sec01 h4 span{
+    color: rgb(204, 183, 143);
+}
+#sec01 p, h4, button{
+    margin-bottom: 15px;
+}
+.let{
+    font-size: 50px;
+    position: absolute;
+    margin-top: 15%;
+    margin-left: 40%;
+    color: rgba(0, 0, 0, 0.8);
+    font-family: "Herr Von Muellerhoff", cursive;
+}
+.botão{
+    position: absolute;
+    margin-top: 26%;
+    flex-direction: row;
+    display: flex;
+}
+.botão img{
+    height: 50px;
+    width: 50px;
+}
+#centro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.div1 li {
+    margin-bottom: 20%;
+    list-style: none;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+#sec02 h4{
+    margin: 7%;
+    margin-left: 70vh;
+    text-align: center;
+    font-size: 20px;
+}
+ .linha{
+    object-fit: contain;
+    height: 160px;
+    flex-direction: row;
+    display: flex;
+    align-items: center;
+    margin-left: 80vh;
+ }
+ .linha div:hover img{
+    filter: brightness(50%);
+}
+ .img1{
+    background-image: url(image_1.jpg)
+ }
+ .img2{
+    background-image: url(image_2.jpg)
+ }
+ .img3{
+    background-image: url(image_3.jpg)
+ }
+ .img4{
+    background-image: url(image_4.jpg)
+ }
+ .img5{
+    background-image: url(image_5.jpg);
+ }
+footer{
+    margin-left: 22%;
+    width: 78%;
+    margin-top: 7%;
+    background-color: rgb(36, 36, 35);
+    justify-content: center;
+    padding: 8%;
+}
+.fotos{
+   list-style: none;
+}
+.qdentro{
+    display: flex;
+}
+.foto1 img, .foto2 img, .foto3 img{
+     width: 70px;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    object-fit: cover;
+}
+.foto4 img, .foto5 img, .foto6 img{
+     width: 70px;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    object-fit: cover;
+}
+.quebra{
+    flex-direction: row;
+    display: flex;
+}
+.q1 h2, .q2 h2, .q3 h2{
+    color: rgb(255, 255, 255);
+    font-family: Poppins, Arial, sans-serif;
+    font-size: 16px;
+    margin-bottom: 10%;
+}
+.q2{
+    margin-left: 10%;
+}
+.q2 span{ 
+    color: white;
+}
+.q2 li{
+    list-style: none;
+    margin-bottom: 8%;
+}
+.q2 a{
+     text-underline-offset: 10px;
+    color: rgba(255, 255, 255, 0.5)
+}
+.q3{
+    margin-left: 10%;
+}
+.q3 a{
+    text-decoration: none;
+}
+.q3 li{
+    list-style: none;
+}
+.text{
+    color: rgba(255, 255, 255, 0.5);
+}
+.text2{
+    color: white;
+}
+.imagem img{
+    width: 30px;
+    height: 30px;
+}
+
+.img {height: 200px;
+    width: 200px;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.img>svg {width: 50px;
+height: 50px;
+color: white;
+fill: white;
+opacity: 0;
+transition: 0.3s;}
+
+.img:hover >svg {opacity: 1;}

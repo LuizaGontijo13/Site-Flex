@@ -1,0 +1,319 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+
+#img{
+border-radius: 100%;
+width: 160px;
+height: 160px;
+background-image: url(author.jpg);
+background-size: cover;
+}
+header{
+    height: 100vh;
+    width: 22%;
+    background-color: rgb(255, 255, 255);
+    position: fixed;
+}
+header h4{
+    letter-spacing: -1px;
+    font-weight: bold;
+    color: black;
+    font-size: 27px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header a{
+    text-decoration: none;
+    color: rgb(102, 99, 99);
+    font-size: 21px;
+}
+.baixo{
+    margin-top: 30vh;
+}
+.baixo p{
+    font-size: 20px;
+    color: black;
+}
+.baixo input{
+    height: 3vh;
+    width: 25vh;
+}
+.div1 a:hover{
+   color: black;
+   text-decoration: underline;
+}
+.contac{
+    color: black;
+   text-decoration: underline;
+}
+#centro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.div1 li {
+    margin-bottom: 20%;
+    list-style: none;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+.contact{
+    background-color: #c9b792;
+    height: 190px;
+    padding-left: 190px;
+    padding-top: 55px;
+    width: 78%;
+    margin-left: 22%;
+}
+
+.links{
+    display: flex;
+    gap: 15px;
+}
+
+.links a{
+    color: #5a5348;
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-family: Arial, sans-serif;
+    text-decoration: underline;
+}
+
+.links a:hover{
+    color: black;
+}
+
+.contact h1{
+    font-size: 38px;
+    margin-top: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.meio{
+    width: 78%;
+    height: 100vh;
+    margin-left: 22%;
+    display: flex;
+    flex-direction: row;
+}
+.meio h1{
+    margin-left: 3%;
+    margin-top: 5%;
+    font-size: 25px;
+    position: absolute;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.diiv1{
+    background-color:rgb(245, 240, 240);
+    width: 170px;
+    height: 100px;
+    margin-top: 15%;
+    margin-left: 7%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.diiv1 span{
+    color:  #adadad;
+}
+.diiv2{
+    background-color:rgb(245, 240, 240);
+    width: 170px;
+    height: 100px;
+    margin-top: 15%;
+    margin-left: 7%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.diiv2 span{
+    color:  #adadad;
+}
+.diiv2, .diiv3{
+    font-size: 15px;
+}
+.diiv3{
+    background-color:rgb(245, 240, 240);
+    width: 170px;
+    height: 100px;
+    margin-top: 15%;
+    margin-left: 7%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.diiv3 span{
+    color:  #adadad;
+}
+.diiv4{
+   background-color:rgb(245, 240, 240);
+    width: 170px;
+    height: 100px;
+    margin-top: 15%;
+    margin-left: 7%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.diiv4 span{
+    color:  #adadad;
+}
+.diiv4 a{
+    color: black;
+    text-decoration: none;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 78%;
+    margin-left: 22%;
+    width: 40%;
+    margin-top: -20%;
+    height: 50vh;
+    background-color: rgb(245, 240, 240);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10%;
+}
+
+input, textarea{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+}
+input, textarea, button{
+    width: 300px;
+}
+textarea{
+    height: 150px;
+    resize: none;
+}
+
+button{
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ccb78f;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover{
+    opacity: 0.8;
+}
+.quadrado{
+  width: 50vh;
+  height: 60vh;
+  background-color: rgb(201, 200, 200);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-left: 63%;
+  margin-top: -35.5%;
+  position: relative;
+  margin-bottom: 1%;}
+  
+.quadrado img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.texto{
+  text-align: center;
+  margin-top: 10px;
+  white-space: nowrap;
+}
+.texto h1{
+    font-size: 20px;
+    color: #9e9e9e;
+}
+.texto p {
+    color: #000000;
+    font-weight: 100;
+    margin: 2px;
+}
+footer{
+    margin-left: 22%;
+    width: 78%;
+    background-color: rgb(36, 36, 35);
+    justify-content: center;
+    padding: 8%;
+    margin-top: 50px;
+}
+.fotos{
+   list-style: none;
+}
+.qdentro{
+    display: flex;
+}
+.foto1 img, .foto2 img, .foto3 img{
+     width: 70px;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    object-fit: cover;
+}
+.foto4 img, .foto5 img, .foto6 img{
+     width: 70px;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    object-fit: cover;
+}
+.quebra{
+    flex-direction: row;
+    display: flex;
+}
+.q1 h2, .q2 h2, .q3 h2{
+    color: rgb(255, 255, 255);
+    font-family: Poppins, Arial, sans-serif;
+    font-size: 16px;
+    margin-bottom: 10%;
+}
+.q2{
+    margin-left: 10%;
+}
+.q2 span{ 
+    color: white;
+}
+.q2 li{
+    list-style: none;
+    margin-bottom: 8%;
+}
+.q2 a{
+     text-underline-offset: 10px;
+    color: rgba(255, 255, 255, 0.5)
+}
+.q3{
+    margin-left: 10%;
+}
+.q3 a{
+    text-decoration: none;
+}
+.q3 li{
+    list-style: none;
+}
+.text{
+    color: rgba(255, 255, 255, 0.5);
+}
+.text2{
+    color: white;
+}
+.imagem img{
+    width: 30px;
+    height: 30px;
+}
